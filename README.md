@@ -2,7 +2,7 @@
 
 Check NELFUND eligibility in 1 minute. Free guide for Nigerian students.
 
-🌐 **Live Website:** https://yourusername.github.io/student-guide-nigeria/
+🌐 **Live Website:** https://naija-nelfund-hub.vercel.app
 
 ## What This Site Does
 
