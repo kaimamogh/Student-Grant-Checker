@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NELFUND Eligibility Checker: Am I Eligible for Student Loan?</title>
+<meta name="description" content="Check if you are eligible for NELFUND student loan 2026/2027 in 1 minute. Public school, JAMB, NIN, BVN checker.">
+<style>
+  body{font-family:Arial,sans-serif;margin:0;background:#f4f6f8;color:#222;line-height:1.7}
+  header{background:#0b6e2f;color:white;padding:20px;text-align:center}
+  nav{background:#084d20;padding:12px;text-align:center;position:sticky;top:0}
+  nav a{color:white;margin:0 8px;font-weight:bold;text-decoration:none;font-size:14px}
+  .container{max-width:800px;margin:20px auto;background:white;padding:25px;border-radius:12px}
+  h1{font-size:27px;line-height:1.3}
+  h3{color:#0b6e2f}
+  .box{background:#eafff1;border-left:5px solid #0b6e2f;padding:15px;border-radius:8px}
+  .warning{background:#fff3cd;border-left:5px solid #ff9800;padding:15px;border-radius:8px}
+  .q{background:#f9f9f9;border:1px solid #ddd;padding:16px;margin:14px 0;border-radius:10px}
+  .q p{font-weight:bold;margin:0 0 10px}
+  label{display:block;background:white;border:1px solid #ccc;padding:11px;margin:7px 0;border-radius:8px;cursor:pointer}
+  .btn{display:inline-block;background:#0b6e2f;color:white;padding:13px 22px;border-radius:8px;margin:10px 5px 10px 0;text-decoration:none;font-weight:bold;border:none;font-size:16px;cursor:pointer}
+  .btn2{background:#222}
+  .ad{background:#eee;border:2px dashed #bbb;text-align:center;padding:25px;margin:25px 0;color:#666;border-radius:8px}
+  #result{display:none;padding:20px;border-radius:10px;margin-top:20px}
+  .yes{background:#eafff1;border:2px solid #0b6e2f}
+  .no{background:#ffecec;border:2px solid #d32f2f}
+  .maybe{background:#fff8e1;border:2px solid #ff9800}
+  details{background:#f9f9f9;border:1px solid #ddd;padding:15px;margin:10px 0;border-radius:8px}
+  summary{font-weight:bold;cursor:pointer;color:#0b6e2f}
+  footer{background:#222;color:white;text-align:center;padding:25px;margin-top:30px}
+  footer a{color:#7dffab;margin:0 8px;text-decoration:none}
+</style>
+</head>
+<body>
+
+<header><h2>Student Guide Nigeria</h2><p>NELFUND • JAMB • School News</p></header>
+
+<nav>
+  <a href="index.html">🏠 Homepage</a>
+  <a href="nelfund.html">NELFUND</a>
+  <a href="eligibility.html">Eligibility</a>
+  <a href="#faq">FAQ</a>
+</nav>
+
+<div class="container">
+  <h1>NELFUND Eligibility Checker: Am I Eligible?</h1>
+  <div class="box">Answer 6 questions. We will tell you instantly if you can apply. <strong>Do not enter NIN or BVN here.</strong></div>
+
+  <div class="ad">MONETAG AD 1 - Paste code here</div>
+
+  <form id="checker">
+    <div class="q"><p>1. Are you a Nigerian citizen?</p>
+      <label><input type="radio" name="q1" value="yes"> Yes</label>
+      <label><input type="radio" name="q1" value="no"> No</label>
+    </div>
+
+    <div class="q"><p>2. What type of school are you in?</p>
+      <label><input type="radio" name="q2" value="public"> Public university / polytechnic / college of education</label>
+      <label><input type="radio" name="q2" value="private"> Private university / polytechnic</label>
+      <label><input type="radio" name="q2" value="secondary"> Secondary school / not yet admitted</label>
+    </div>
+
+    <div class="q"><p>3. Do you have a JAMB number?</p>
+      <label><input type="radio" name="q3" value="yes"> Yes, I have JAMB number</label>
+      <label><input type="radio" name="q3" value="no"> No JAMB number</label>
+    </div>
+
+    <div class="q"><p>4. Do you have NIN and BVN?</p>
+      <label><input type="radio" name="q4" value="both"> Yes, I have both</label>
+      <label><input type="radio" name="q4" value="one"> I have only one</label>
+      <label><input type="radio" name="q4" value="none"> I have none</label>
+    </div>
+
+    <div class="q"><p>5. Has your school uploaded your record to NELFUND?</p>
+      <label><input type="radio" name="q5" value="yes"> Yes / I think yes</label>
+      <label><input type="radio" name="q5" value="no"> No / Portal said not uploaded</label>
+      <label><input type="radio" name="q5" value="dontknow"> I don't know</label>
+    </div>
+
+    <div class="q"><p>6. Have you defaulted on a government loan or been expelled for exam malpractice / fraud?</p>
+      <label><input type="radio" name="q6" value="no"> No, never</label>
+      <label><input type="radio" name="q6" value="yes"> Yes</label>
+    </div>
+
+    <button type="button" class="btn" onclick="checkEligibility()">Check My Eligibility ✅</button>
+    <a class="btn btn2" href="index.html">← Homepage</a>
+  </form>
+
+  <div id="result"></div>
+
+  <div class="ad">MONETAG AD 2 - Paste code here</div>
+
+  <h3 id="faq">Eligibility FAQ</h3>
+  <details><summary>Private school students?</summary><p>Not eligible for now. Only public institutions.</p></details>
+  <details><summary>I don't have BVN yet?</summary><p>Go to your bank and get BVN before applying. You need it.</p></details>
+  <details><summary>Direct Entry students?</summary><p>Yes, eligible, but you still need JAMB number.</p></details>
+  <details><summary>Part-time students?</summary><p>Check if your school uploaded you. Many part-time records are not uploaded.</p></details>
+
+  <p><em>This checker is a guide only. Final decision is by NELFUND on portal.nelf.gov.ng</em></p>
+</div>
+
+<footer>
+  <p>Student Guide Nigeria © 2026</p>
+  <a href="index.html">Homepage</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a>
+</footer>
+
+<script>
+function getVal(name){
+  let el=document.querySelector('input[name="'+name+'"]:checked');
+  return el ? el.value : "";
+}
+function checkEligibility(){
+  let q1=getVal("q1"),q2=getVal("q2"),q3=getVal("q3"),q4=getVal("q4"),q5=getVal("q5"),q6=getVal("q6");
+  let box=document.getElementById("result");
+  box.style.display="block";
+
+  if(!q1||!q2||!q3||!q4||!q5||!q6){
+    box.className="maybe";
+    box.innerHTML="<h3>⚠ Answer all questions</h3><p>Please select an answer for every question, then check again.</p>";
+    return;
+  }
+  if(q1==="no"||q2!=="public"||q3==="no"||q6==="yes"){
+    box.className="no";
+    box.innerHTML="<h3>❌ Not Eligible Right Now</h3><p>Based on your answers, NELFUND will likely reject you. Main reasons: private school, no JAMB number, not Nigerian, or previous default/expulsion.</p><a class='btn' href='nelfund.html'>Read Full Guide</a>";
+    return;
+  }
+  if(q4!=="both"||q5==="no"){
+    box.className="maybe";
+    box.innerHTML="<h3>⚠ Almost Eligible - Fix This First</h3><p>You are in a public school, good. But you need both NIN + BVN, and your school must upload your record. Fix that, then apply before 31 Jan 2027.</p><a class='btn' href='nelfund.html'>See Requirements</a>";
+    return;
+  }
+  box.className="yes";
+  box.innerHTML="<h3>✅ You Are Eligible To Apply!</h3><p>Congratulations boss. Go to official portal and apply now. Remember to tick upkeep if you want ₦20,000 monthly.</p><a class='btn' href='https://portal.nelf.gov.ng' target='_blank'>Apply on Official Portal</a> <a class='btn btn2' href='nelfund.html'>Step by Step Guide</a>";
+  box.scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
