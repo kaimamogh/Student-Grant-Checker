@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yourusername.github.io/student-guide-nigeria/sitemap.xml
+Sitemap: https://naija-nelfund-hub.vercel.app/sitemap.xml
